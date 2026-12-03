@@ -2156,5 +2156,24 @@
     "flash_reduction": 0,
     "couleurs": [],
     "createdAt": "2026-12-03T16:17:46.046Z"
+  },
+  {
+    "id": "1796315276634",
+    "nom": "Jbl flip7",
+    "prix": 20000,
+    "categorie": "Autres",
+    "genre": "Unisexe",
+    "image": "https://raw.githubusercontent.com/lewilskhaled/Khaled-Watch/main/images/1796315278836-rpf2ei-Jbl-flip7-principal.webp",
+    "description": "",
+    "img_gauche": "",
+    "img_droit": "",
+    "img_dos": "",
+    "halo_cadran": "or",
+    "is_patron": false,
+    "moods": [],
+    "flash_fin": "",
+    "flash_reduction": 0,
+    "couleurs": [],
+    "createdAt": "2026-12-03T16:27:56.634Z"
   }
 ]
