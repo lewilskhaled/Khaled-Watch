@@ -2137,5 +2137,24 @@
     "flash_reduction": 0,
     "couleurs": [],
     "createdAt": "2026-12-03T16:05:03.711Z"
+  },
+  {
+    "id": "1796314666045",
+    "nom": "Ring light 14pouce",
+    "prix": 8000,
+    "categorie": "Autres",
+    "genre": "Unisexe",
+    "image": "https://raw.githubusercontent.com/lewilskhaled/Khaled-Watch/main/images/1796314686503-l9krnr-Ring-light-14pouce-principal.webp",
+    "description": "",
+    "img_gauche": "",
+    "img_droit": "",
+    "img_dos": "",
+    "halo_cadran": "or",
+    "is_patron": false,
+    "moods": [],
+    "flash_fin": "",
+    "flash_reduction": 0,
+    "couleurs": [],
+    "createdAt": "2026-12-03T16:17:46.046Z"
   }
 ]
