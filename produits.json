@@ -2099,5 +2099,24 @@
       }
     ],
     "createdAt": "2026-12-03T15:35:39.031Z"
+  },
+  {
+    "id": "1796313155366",
+    "nom": "Vans",
+    "prix": 18000,
+    "categorie": "Autres",
+    "genre": "Unisexe",
+    "image": "https://raw.githubusercontent.com/lewilskhaled/Khaled-Watch/main/images/1796313158054-sdlr1h-Vans-principal.webp",
+    "description": "",
+    "img_gauche": "",
+    "img_droit": "",
+    "img_dos": "",
+    "halo_cadran": "or",
+    "is_patron": false,
+    "moods": [],
+    "flash_fin": "",
+    "flash_reduction": 0,
+    "couleurs": [],
+    "createdAt": "2026-12-03T15:52:35.366Z"
   }
 ]
