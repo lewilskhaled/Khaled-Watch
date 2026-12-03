@@ -2047,5 +2047,57 @@
     "flash_reduction": 0,
     "couleurs": [],
     "createdAt": "2026-11-26T21:06:35.347Z"
+  },
+  {
+    "id": "1796312139031",
+    "nom": "Cartier",
+    "prix": 12000,
+    "categorie": "Montres",
+    "genre": "Femme",
+    "image": "https://raw.githubusercontent.com/lewilskhaled/Khaled-Watch/main/images/1796312154087-t1t01o-Cartier-principal.webp",
+    "description": "",
+    "img_gauche": "",
+    "img_droit": "",
+    "img_dos": "",
+    "halo_cadran": "or",
+    "is_patron": false,
+    "moods": [],
+    "flash_fin": "",
+    "flash_reduction": 0,
+    "couleurs": [
+      {
+        "nom": "Noir",
+        "hex": "#000000",
+        "image": "https://raw.githubusercontent.com/lewilskhaled/Khaled-Watch/main/images/1796312154161-odnrrf-Cartier-Noir.webp",
+        "img_gauche": "",
+        "img_droit": "",
+        "img_dos": ""
+      },
+      {
+        "nom": "Noir doré",
+        "hex": "#000000",
+        "image": "https://raw.githubusercontent.com/lewilskhaled/Khaled-Watch/main/images/1796312154234-6lnmrc-Cartier-Noir-dore.webp",
+        "img_gauche": "",
+        "img_droit": "",
+        "img_dos": ""
+      },
+      {
+        "nom": "Rose doré",
+        "hex": "#000000",
+        "image": "https://raw.githubusercontent.com/lewilskhaled/Khaled-Watch/main/images/1796312154280-br9gtl-Cartier-Rose-dore.webp",
+        "img_gauche": "",
+        "img_droit": "",
+        "img_dos": ""
+      },
+      {
+        "nom": "Rouge",
+        "hex": "#3c0101",
+        "image": "https://raw.githubusercontent.com/lewilskhaled/Khaled-Watch/main/images/1796312154336-8wjs7o-Cartier-Rouge.webp",
+        "img_gauche": "",
+        "img_droit": "",
+        "img_dos": ""
+      }
+    ],
+    "createdAt": "2026-12-03T15:35:39.031Z"
   }
 ]
