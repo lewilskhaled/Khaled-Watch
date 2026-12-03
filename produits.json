@@ -2175,5 +2175,24 @@
     "flash_reduction": 0,
     "couleurs": [],
     "createdAt": "2026-12-03T16:27:56.634Z"
+  },
+  {
+    "id": "1796315901135",
+    "nom": "Air pod4",
+    "prix": 8000,
+    "categorie": "Autres",
+    "genre": "Unisexe",
+    "image": "https://raw.githubusercontent.com/lewilskhaled/Khaled-Watch/main/images/1796315917957-0fwb5g-Air-pod4-principal.webp",
+    "description": "",
+    "img_gauche": "",
+    "img_droit": "",
+    "img_dos": "",
+    "halo_cadran": "or",
+    "is_patron": false,
+    "moods": [],
+    "flash_fin": "",
+    "flash_reduction": 0,
+    "couleurs": [],
+    "createdAt": "2026-12-03T16:38:21.135Z"
   }
 ]
